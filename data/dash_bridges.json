@@ -65,19 +65,19 @@
 },
 {
 "theme": "AI content & meme formats",
-"worlds": "Music · Gaming · Sports",
+"worlds": "Music · Sports · Gaming (co-occurrence)",
 "evidence": "#bulin47 (Spike, Colombia/Spain-led) · Spanish Reddit stories over Subway Surfers · #catcore/#brainrotcore leads",
 "link": "AI templates move a sound or format across dance, game footage and sport clips; Latin audiences lead.",
 "strength": "Medium",
 "commercial": "",
-"kind": "Cross-world use observed",
-"crossover_evidence": "Cross-world use observed (not verified adoption): the #bulin47 template appears in dembow dance videos and in football clips. No dated sequence or link between specific creators yet.",
-"step": 4,
-"step_name": "Cross-world use observed",
-"verification_status": "Not verified: no count of 5+ unrelated creators in a second community, no dated sequence",
+"kind": "Adoption (verified)",
+"crossover_evidence": "Verified adoption, Nov 20 trace: the \"Dame Hombro\" shoulder dance (Bulin 47 x Kevin Wai, Dominican dembow) was taken up by football (29 unrelated creators, Oct 16 - Nov 20, incl. pro players' goal celebrations, youth academies and fan edits; Latin America-led) and by workplaces (25 unrelated creators, Oct 15 - Nov 20, incl. Walmart staff, a Toyota dealership, a beauty spa, electricians; US-led, Latino workers). Sequence: viral freestyle clip and AI filter Oct 2-10, workplaces from Oct 14, football from Oct 16, official video Nov 13. Gaming: one GTA VI post only (co-occurrence). Transmission between specific creators not shown.",
+"step": 5,
+"step_name": "Adoption (verified)",
+"verification_status": "Verified: 5+ unrelated creators in each second world, dated (trace Nov 20)",
 "first_observed_at": "2026-10-21",
-"last_checked_at": "2026-10-26",
-"evidence_refs": "dash_signals.json; dash_communities.json; snapshots (Oct 19–22)"
+"last_checked_at": "2026-11-20",
+"evidence_refs": "snapshots/trace_bulin47/ (hashtag_bulin47, keyword_damehombro_futbol, keyword_damehombro_trabajo; Reddit search notes)"
 },
 {
 "theme": "Nostalgia & reminiscence",

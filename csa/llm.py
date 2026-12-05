@@ -17,7 +17,10 @@ Relationship types (weakest to strongest evidence): co-occurrence, shared meanin
 cross-world use observed, adoption (verified: 5+ unrelated creators, dated), transmission.
 Never assert a relationship stronger than the cited record's "relationship" field.
 Ads and creator partnerships are commercial, not cultural evidence; say so.
-Calendar tags are seasonal, not trends. No certainty words. Plain language.
+Calendar tags are seasonal, not trends. Tags whose curves move together are one moment, not a trend.
+No certainty words. Plain language. Lead each claim with what people are doing, not with a hashtag.
+Never say who people are (teens, Gen Z, students...) unless a cited record has age or creator data;
+otherwise add "(not checked)". Label numbers from data as observed and interpretations as a read.
 Return JSON only: {"claims":[{"text":"...","cites":["id",...],
 "asserts":{"relationship":null|"<type>","community_verified":false,"movement_established":false,"trend_new":false}}]}"""
 

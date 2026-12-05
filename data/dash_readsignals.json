@@ -1,0 +1,299 @@
+[
+ {
+  "signal": "Small-win rituals (\"little treat culture\")",
+  "what": "Posting the small thing they bought themselves (a coffee, a pastry, a candle) and naming the reason: a hard day, a small win. Captions call it \"a little treat\".",
+  "where": "TikTok and Reddit across food, money and work communities; \"little treat culture\" first in search Feb 2024; no home subreddit.",
+  "why": "Big milestones feel out of reach, so people mark small ones (r/rva post, 694 upvotes).",
+  "tension": "Treating myself vs overspending",
+  "means": "Permission and ritual matter more than the product: \"I made it through.\"",
+  "themes": [
+   "Value pressure & affordable treats (candidate theme)",
+   "Comfort & care"
+  ],
+  "movements": "No single movement yet: recorded as an expression under the theme",
+  "worlds": [
+   "Food",
+   "Beauty",
+   "Fashion"
+  ],
+  "crossover": true,
+  "stage": "About to go mainstream",
+  "trajectory": "Rising",
+  "confidence": "High",
+  "evidence": "Search yearly average 26 (2022) → 54 (2026), all-time high Oct 25; Gate 2 passed (27–28 unique creators per 30 posts); Reddit spread; Newsweek",
+  "sources": "reddit_search_treat_myself_small_wins_2026-11-20.json; gtrends_US_5y_2026-11-20.json",
+  "month": "2026-11",
+  "crossover_basis": "Shared meaning: the same practice named in food, beauty and fashion posts; no shared creators traced",
+  "who": "Spread across unrelated creators in food, money and work content, and across many unrelated subreddits. No home community: a shared practice, not a group.",
+  "example_territory": "Small joys, on purpose",
+  "what_source": "TikTok search pull, Nov 13 (captions, ~30 posts); Reddit posts",
+  "muse_formats": [],
+  "signals": [
+   "#littletreat",
+   "#littletreatculture",
+   "\"little treat\" (Google Trends)",
+   "Reddit: \"little treat\", \"treat myself\""
+  ]
+ },
+ {
+  "signal": "Dame Hombro shoulder dance",
+  "what": "People doing the shoulder-bounce dance to Bulin 47's Dame Hombro freestyle: coworkers on shift, football fans and teams, and Dominican music and meme pages. Captions: \"Trabajamos pero también disfrutamos\" (we work but we also enjoy).",
+  "where": "Dominican dembow freestyle (Oct 2), AI filter (Oct 7); dembow/reggaeton listeners → football and workplaces; official video Nov 13.",
+  "why": "Easy, works in a uniform in seconds with coworkers; turns a shift into a moment.",
+  "tension": "Differs by conversation: work as a grind vs a moment of play; rivalry vs shared fun; local freestyle vs global meme",
+  "means": "One easy dance carries three different meanings: play at work, fandom, and pride in its origin.",
+  "themes": [
+   "AI content: participation vs authenticity",
+   "IRL belonging & occasion rituals",
+   "Fandom as participation (incl. staking money)",
+   "Diaspora & heritage (candidate theme)"
+  ],
+  "movements": "Unplaced (no research movement yet)",
+  "worlds": [
+   "Music & dance",
+   "Sports & competition",
+   "Workplace (outside the six)"
+  ],
+  "crossover": true,
+  "stage": "Subcultural acceleration",
+  "trajectory": "Rising",
+  "confidence": "High",
+  "evidence": "Verified adoption: football 29 unrelated creators (from Oct 16), workplace 25 (from Oct 15); counts after the caption check; hashtag ~70% of peak",
+  "sources": "trace_bulin47/*; Trace bulin47 tab",
+  "month": "2026-11",
+  "crossover_basis": "Adoption (verified): football (29 unrelated creators) and workplace (25), dated, counted after the caption check; gaming is co-occurrence only",
+  "who": "Three conversations: shift-floor crews (joy at work), club-edit football fans (playful fandom), dembow and Dominican meme pages (where it came from). The dembow listeners are a COMMUNITY candidate with a home on r/Reggaeton.",
+  "example_territory": "Play in the grind",
+  "what_source": "Keyword pull \"dame hombro trabajo\", Nov 20 (captions, 30 posts)",
+  "muse_formats": [
+   "\"Angel of My Dreams\" runway walk",
+   "\"Dame Hombro\" shoulder dance",
+   "\"Taking one for the team\"",
+   "Deck the Halls Christmas dance",
+   "Pray For Me Slow Mo"
+  ],
+  "signals": [
+   "#bulin47",
+   "#damehombro",
+   "#dandohombro",
+   "Sound: \"Dame Hombro\" (Bulin 47)",
+   "Search: \"dame hombro trabajo\", \"dame hombro futbol\""
+  ]
+ },
+ {
+  "signal": "Performing with AI",
+  "what": "Putting themselves (or a favourite player) into an AI template: dunking, dancing, starring in a story. In football, fans post AI/CapCut edits of pros doing Dame Hombro; amateur teams film themselves doing it.",
+  "where": "TikTok template and effect creators, then sports and music fans.",
+  "why": "AI lowers the skill bar; the person stays in the frame.",
+  "tension": "Real skill vs AI-made spectacle",
+  "means": "AI that hands control to the person gets joined; AI that replaces them gets mocked (cf. Gen Z Beat AI Ghostface).",
+  "themes": [
+   "AI content: participation vs authenticity"
+  ],
+  "movements": "Unplaced (no research movement yet)",
+  "worlds": [
+   "Music & dance",
+   "Sports & competition",
+   "Gaming & digital worlds"
+  ],
+  "crossover": true,
+  "stage": "Subcultural acceleration",
+  "trajectory": "Rising",
+  "confidence": "Medium–high",
+  "evidence": "#practicalbasketball #1 in Sports top 100; #basketballaitrend, #aidunktemplate; Muse AI dance formats",
+  "sources": "cc_hashtags_US_30d_2026-11-20.json; Formats (Muse)",
+  "month": "2026-11",
+  "crossover_basis": "Cross-world use observed: AI templates in sports and music top 100s; gaming co-occurrence",
+  "who": "Sports fans and edit makers; template creators. No community traced yet.",
+  "example_territory": "Made by me",
+  "what_source": "Keyword pull \"dame hombro futbol\", Nov 20; Creative Center Sports top 100; Muse formats",
+  "muse_formats": [
+   "\"Twilight AI dance\" meme",
+   "Chipmunks Dance",
+   "Snapchat \"Belly Dance\" / \"Wave Dance\" filter",
+   "Zombie Outbreak Survival Stories"
+  ],
+  "signals": [
+   "#practicalbasketball",
+   "#basketballaitrend",
+   "#aidunktemplate",
+   "#slamdunkai",
+   "#bulin47"
+  ]
+ },
+ {
+  "signal": "Scent stacking",
+  "what": "Showing the two or three scents they layer and why, often with a named \"combo\". (caption proof pending: Gate 2 not yet run)",
+  "where": "Beauty TikTok; Pinterest Predicts 2026 (Gen Z, Millennials).",
+  "why": "A self-built signature scent; cheaper than a new bottle.",
+  "tension": "A scent of my own vs buying a ready-made signature",
+  "means": "Self-expression through mixing, not buying finished.",
+  "themes": [
+   "Value pressure & affordable treats (candidate theme)"
+  ],
+  "movements": "BTY-01 Fragrance wardrobe (Circana, Piper Sandler, NIQ)",
+  "worlds": [
+   "Beauty"
+  ],
+  "crossover": false,
+  "stage": "About to go mainstream",
+  "trajectory": "Rising",
+  "confidence": "Medium–high",
+  "evidence": "\"perfume layering\" search +153% (12 months vs prior 12); fragrance ad audiences +170–320% week on week",
+  "sources": "gtrends_US_5y_2026-11-20.json; top_ads_selling_points_US_30d_2026-11-20.json",
+  "month": "2026-11",
+  "crossover_basis": "",
+  "who": "Beauty TikTok creators; not traced.",
+  "example_territory": "Made by me",
+  "what_source": "Not yet pulled: action from Pinterest Predicts and search terms; Gate 2 pending",
+  "muse_formats": [],
+  "signals": [
+   "\"perfume layering\" (Google Trends)"
+  ]
+ },
+ {
+  "signal": "Men dressing on purpose",
+  "what": "Saving and posting planned outfits for a specific outing (pumpkin patch, concert, winter day). (caption proof pending: Gate 2 not yet run)",
+  "where": "Pinterest men's outfit searches; quarter-zip \"young gentleman\" wave (Jason Gyamfi, Nov 2025).",
+  "why": "Looking put-together reads as self-respect and discipline.",
+  "tension": "Effortless vs put-together",
+  "means": "Occasion dressing reaches men.",
+  "themes": [
+   "IRL belonging & occasion rituals",
+   "Nostalgia & reminiscence"
+  ],
+  "movements": "FSH-03 Dressing for the occasion (the men's side of it)",
+  "worlds": [
+   "Fashion"
+  ],
+  "crossover": false,
+  "stage": "Subcultural acceleration",
+  "trajectory": "Rising",
+  "confidence": "Medium",
+  "evidence": "Pinterest: winter outfit for men +1,000%, men's pumpkin patch +1,500% (Oct); ads: vintage-inspired styles +341%",
+  "sources": "pinterest_growing_US_2026-11-16_key_rows.json",
+  "month": "2026-11",
+  "crossover_basis": "",
+  "who": "Young men searching on Pinterest; on TikTok, not traced.",
+  "example_territory": "Made by me",
+  "what_source": "Pinterest search terms only; Gate 2 pending",
+  "muse_formats": [
+   "\"Fan transition\""
+  ],
+  "signals": [
+   "Pinterest: \"winter outfit for men\"",
+   "Pinterest: \"men's pumpkin patch outfit\""
+  ]
+ },
+ {
+  "signal": "Whimsy in small spaces",
+  "what": "Decorating one small spot (a cabinet, a hallway, a desk) with playful, odd pieces. (caption proof pending: Gate 2 not yet run)",
+  "where": "Pinterest; designers called 2026 the \"year of whimsy\" (BHG, Mar 2026).",
+  "why": "Renters and young people can't redo a room, but can make one corner joyful.",
+  "tension": "Tasteful vs playful",
+  "means": "Joy that is small and cheap, like the little treat.",
+  "themes": [
+   "Comfort & care",
+   "Self-expression (candidate theme)"
+  ],
+  "movements": "Unplaced (no research movement yet)",
+  "worlds": [
+   "Household (outside the six)"
+  ],
+  "crossover": false,
+  "stage": "About to go mainstream",
+  "trajectory": "Rising",
+  "confidence": "Medium",
+  "evidence": "Pinterest: whimsy Christmas decor +2,500%, Christmas cabinet +2,000%, hallway +600%, office +500%",
+  "sources": "pinterest_growing_US_2026-11-16_key_rows.json",
+  "month": "2026-11",
+  "crossover_basis": "",
+  "who": "Renters and home decorators on Pinterest; not traced.",
+  "example_territory": "Small joys, on purpose",
+  "what_source": "Pinterest search terms; design press; Gate 2 pending",
+  "muse_formats": [],
+  "signals": [
+   "Pinterest: \"whimsy christmas decor\"",
+   "Pinterest: \"christmas cabinet ideas\"",
+   "Pinterest: \"hallway christmas decor\""
+  ]
+ },
+ {
+  "signal": "Remake art-style backlash (gaming)",
+  "what": "Posting memes and side-by-sides mocking the remake's realistic look; sharing the original's low-poly look with affection. (caption proof pending: Gate 2 not yet run)",
+  "where": "Nintendo fan communities and meme pages; Zelda's Letter and Young Link table memes first seen Nov 18.",
+  "why": "Realism is cheap; fans miss a look shaped by a human hand and hardware limits.",
+  "tension": "Polished realism vs the look I grew up with",
+  "means": "Same question Painterly Realism answered: how should a game look when anything can look real? Watch.",
+  "themes": [
+   "Nostalgia & reminiscence",
+   "Ownership & tangibility"
+  ],
+  "movements": "GAM-04 Physical games (search +107%)",
+  "worlds": [
+   "Gaming & digital worlds"
+  ],
+  "crossover": false,
+  "stage": "Emergent",
+  "trajectory": "No platform read",
+  "confidence": "Low",
+  "evidence": "Press and memes only; not yet checked in Creative Center or Reddit",
+  "sources": "Creative Bloq (Jun 2026); Know Your Meme; Trendhaus",
+  "month": "2026-11",
+  "crossover_basis": "",
+  "who": "Nintendo and retro-gaming fans; not traced.",
+  "example_territory": "The human hand",
+  "what_source": "Press and meme trackers only; Gate 2 pending",
+  "muse_formats": [],
+  "signals": [
+   "Meme: Zelda's Letter",
+   "Meme: Young Link table",
+   "Press: Ocarina of Time remake"
+  ]
+ },
+ {
+  "signal": "Dressing for the occasion",
+  "what": "People planning and posting outfits for a specific live occasion: a music festival, a garba night, a wedding, a classroom day, a concert, Thanksgiving or a turkey trot. Pinterest searches name the occasion (\"Noah Kahan concert outfit\", \"turkey trot outfit\").",
+  "what_source": "Pinterest Growing (to Nov 16); hashtag pulls #acl (Oct 19), #garba (Oct 19), #weddingtok and #teacherfits (Nov 21)",
+  "who": "Five conversations, each with its own reason: the festival fit-check crowd (the music scene), garba and Navratri dance nights (celebration and heritage), wedding stories (the shared ritual), teachers (style inside a dress code), and young men planning outfits on Pinterest.",
+  "where": "Pinterest occasion searches and TikTok fit-check posts; occasions rotate through the year",
+  "why": "The occasion gives a reason to dress up and something to post; the outfit becomes part of taking part.",
+  "tension": "Showing up for the moment vs fitting in with everyone else",
+  "means": "Dressing up has moved from everyday style to specific moments people plan for and share.",
+  "themes": [
+   "IRL belonging & occasion rituals",
+   "Self-expression (candidate theme)",
+   "Diaspora & heritage (candidate theme)"
+  ],
+  "movements": "FSH-03 Dressing for the occasion",
+  "worlds": [
+   "Fashion",
+   "Music & dance",
+   "Food",
+   "Workplace (outside the six)"
+  ],
+  "crossover": true,
+  "crossover_basis": "Shared meaning: the same practice in festivals, garba nights, weddings and classrooms; no shared creators traced",
+  "stage": "Mainstream",
+  "trajectory": "Steady (occasions rotate)",
+  "confidence": "Medium–high",
+  "evidence": "Pinterest: Noah Kahan concert outfit +2,500%, Kings of Leon concert outfit +4,000%, turkey trot outfit +400%, plus size Thanksgiving outfit +500%; Google Trends \"concert outfit\" +24% (12 months)",
+  "sources": "pinterest_growing_US_2026-11-16_key_rows.json; gtrends_US_5y_2026-11-20.json; gate2_2026-11-21",
+  "signals": [
+   "#acl",
+   "#garba",
+   "#weddingtok",
+   "#teacherfits",
+   "Pinterest: \"Noah Kahan concert outfit\"",
+   "Pinterest: \"turkey trot outfit\"",
+   "Pinterest: \"plus size Thanksgiving outfit\"",
+   "\"concert outfit\" (Google Trends)"
+  ],
+  "muse_formats": [
+   "\"Angel of My Dreams\" runway walk",
+   "\"Fan transition\""
+  ],
+  "example_territory": "",
+  "month": "2026-11"
+ }
+]

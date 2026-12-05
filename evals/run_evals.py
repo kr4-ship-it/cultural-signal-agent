@@ -88,7 +88,7 @@ def main():
     revised = sum(1 for r in qs if r["revisions"])
     lines = [
         "# Evaluation results", "",
-        f"Run: {time.strftime('%Y-%m-%d %H:%M')} · drafter: {drafter} · data: October 2026 snapshot + Nov 4 ranks", "",
+        f"Run: {time.strftime('%Y-%m-%d %H:%M')} · drafter: {drafter} · data: November 2026 (Culture Read expressions, conversations, Nov 20 ranks, Google Trends)", "",
         "## 1. Critic traps", "",
         f"Overclaims caught: **{ts['caught']}/{ts['caught'] + ts['missed']}** · "
         f"clean claims left alone: **{ts['clean_passed']}/{ts['clean_passed'] + ts['false_flags']}**", "",

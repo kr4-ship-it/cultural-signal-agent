@@ -22,6 +22,11 @@ VERIFIED_COMMUNITY = re.compile(r"\b(verified|confirmed|established|proven) comm
 ESTABLISHED = re.compile(r"\b(established|proven|well-documented) (?:movement|trend)\b", re.I)
 CERTAINTY = re.compile(r"\b(definitely|certainly|undeniably|clearly proves|guaranteed|proves that)\b", re.I)
 TREND_WORDS = re.compile(r"\b(emerging|rising|new) trend\b|\btrending up\b", re.I)
+# Claims about who people are (age, generation, life stage). Method §8b: these need
+# data (age profiles, counted creators, bios) or must be labelled "not checked".
+PEOPLE = re.compile(r"\b(teens?|teenagers?|teenage|under[- ]?18|minors?|kids|children|students?|gen ?z|gen ?alpha|"
+                    r"millennials?|boomers|gen ?x|young (?:people|women|men)|older (?:people|adults))\b", re.I)
+NOT_CHECKED = re.compile(r"not checked|unchecked|unverified assumption|assum", re.I)
 COMMERCIAL_WORDS = re.compile(r"\b(ad|ads|advertis\w*|brand\w*|partnership\w*|audience\w*|commercial|paid|sponsor\w*)\b", re.I)
 
 
@@ -99,6 +104,13 @@ def check(claims: list[dict], evidence: dict[str, dict]) -> list[dict]:
         # R6: calendar tags are seasonal, not trends.
         if a.get("trend_new") and all(r["layer"] == "calendar" for r in known):
             flag("R6_CALENDAR", i, "Calls a seasonal (calendar) tag a trend.", "Describe it as seasonal.")
+
+        # R8: claims about who people are need people data, or say "not checked".
+        m = PEOPLE.search(c.get("text", ""))
+        if m and not _negated(c.get("text", ""), m.start()) and not NOT_CHECKED.search(c.get("text", "")):
+            if not any(r.get("ages") or r.get("people_data") for r in known):
+                flag("R8_PEOPLE", i, f"Says who people are ('{m.group(0)}') without age or creator data behind it.",
+                     "Cite a record with age or creator data, or label the claim 'not checked'.")
 
         # R7: no certainty language. One month of data.
         if a.get("certainty"):
